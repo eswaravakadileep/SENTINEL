@@ -1,2 +1,1 @@
-# vulnerability_scanner_mini_project
-A Python-based Vulnerability Scanner that identifies open ports, detects running services, and performs basic security assessments to identify potential system weaknesses. Developed to gain practical experience in network security, vulnerability assessment, and ethical hacking. For educational and authorized testing purposes only.
+SENTINEL is a cybersecurity-focused project designed to enhance system security by identifying potential threats, detecting vulnerabilities, and supporting proactive security monitoring. It aims to strengthen threat awareness, improve security analysis, and develop practical skills in ethical hacking, network security, and vulnerability assessment.
