@@ -69,6 +69,7 @@ lib-cov/
 .firebase/
 .dynamodb/
 .serverless/
+.nitro/
 .pnp.*
 .yarn/*
 !.yarn/patches
@@ -117,3 +118,8 @@ temp/
 # Local tool history
 .node_repl_history
 *.seed
+
+# Nx
+.nx/cache
+.nx/workspace-data
+.nx/migrate-runs
